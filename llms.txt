@@ -1,0 +1,45 @@
+# AllIndieGames
+
+> Independent game reporting, design features, studio profiles and developer-maintained game information. The English and Chinese news desks cover different stories. Simplified and Traditional Chinese are two presentations of the same Chinese edition.
+
+The source named on a report supplied the underlying news. The byline identifies who wrote the article. The game library distinguishes alliance member games from other Steam picks. Each member game links to its studio and press kit.
+
+## English
+
+- [Latest news, including short dispatches](https://allindiegames.com/news?lang=en)
+- [Features and reporting](https://allindiegames.com/features?lang=en)
+- [Member games and Steam picks](https://allindiegames.com/games?lang=en)
+- [Independent studios](https://allindiegames.com/studios?lang=en)
+- [About the alliance and membership](https://allindiegames.com/about?lang=en)
+- [Demos and playtests](https://allindiegames.com/demos?lang=en)
+- [Release calendar](https://allindiegames.com/calendar?lang=en)
+- [Sources and corrections](https://allindiegames.com/editorial-policy?lang=en)
+- [News and devlogs RSS](https://allindiegames.com/feed.xml?lang=en)
+
+## 简体中文
+
+- [最新资讯与简讯](https://allindiegames.com/news?lang=zh)
+- [专题与报道](https://allindiegames.com/features?lang=zh)
+- [会员游戏与 Steam 精选](https://allindiegames.com/games?lang=zh)
+- [独立工作室](https://allindiegames.com/studios?lang=zh)
+- [关于联盟与会员权益](https://allindiegames.com/about?lang=zh)
+- [试玩与测试招募](https://allindiegames.com/demos?lang=zh)
+- [游戏发售日历](https://allindiegames.com/calendar?lang=zh)
+- [报道来源与更正](https://allindiegames.com/editorial-policy?lang=zh)
+- [报道与开发日志 RSS](https://allindiegames.com/feed.xml?lang=zh)
+
+## 繁體中文
+
+- [最新資訊與簡訊](https://allindiegames.com/news?lang=zh-Hant)
+- [專題與報道](https://allindiegames.com/features?lang=zh-Hant)
+- [會員遊戲與 Steam 精選](https://allindiegames.com/games?lang=zh-Hant)
+- [獨立工作室](https://allindiegames.com/studios?lang=zh-Hant)
+- [關於聯盟與會員權益](https://allindiegames.com/about?lang=zh-Hant)
+- [試玩與測試招募](https://allindiegames.com/demos?lang=zh-Hant)
+- [遊戲發售日曆](https://allindiegames.com/calendar?lang=zh-Hant)
+- [報道來源與更正](https://allindiegames.com/editorial-policy?lang=zh-Hant)
+- [報道與開發日誌 RSS](https://allindiegames.com/feed.xml?lang=zh-Hant)
+
+## Index
+
+- [Public pages by language](https://allindiegames.com/sitemap.xml)
